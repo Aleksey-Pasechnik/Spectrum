@@ -50,7 +50,7 @@
 
 ---
 
-## Все темы оформления (9 студийных и монохромных тем)
+## Все темы оформления (11 студийных, монохромных и ретро-тем)
 
 Переключайте материал плеера под освещение, монитор и настроение — каждая тема рисуется векторно на GPU в 60+ FPS без потери чёткости на 4K/HiDPI экранах:
 
@@ -62,9 +62,13 @@
 |---|---|---|
 | ![Дерево Spectrum](screenshots/theme_wood.png) | ![Киберпанк Винил Spectrum](screenshots/theme_cyberpunk.png) | ![Карбон Spectrum](screenshots/theme_carbon.png) |
 
-| Windows 12 • Spatial Mica | Liquid Black • Монохром | Liquid White • Монохром |
+| Windows 12 • Spatial Mica | Полярное сияние • Бореалис | Советский конструктивизм |
 |---|---|---|
-| ![Windows 12 Spectrum](screenshots/theme_win12.png) | ![Liquid Black Spectrum](screenshots/theme_liquid_black.png) | ![Liquid White Spectrum](screenshots/theme_liquid_white.png) |
+| ![Windows 12 Spectrum](screenshots/theme_win12.png) | ![Полярное сияние Spectrum](screenshots/theme_aurora.png) | ![Конструктивизм Spectrum](screenshots/theme_soviet.png) |
+
+| Liquid Black • Монохром | Liquid White • Монохром |
+|---|---|
+| ![Liquid Black Spectrum](screenshots/theme_liquid_black.png) | ![Liquid White Spectrum](screenshots/theme_liquid_white.png) |
 
 ---
 
@@ -85,7 +89,7 @@
 ### 3. Полноэкранный режим «Всё в одном» (`3` / `F11`)
 Единое студийное пространство из трёх колонок (**Плеер + Студийный Мастер + Реальный FFT-детектор | Hi-Fi Медиатека | Плейлист и Очередь**):
 
-![Полноэкранный режим Стекло](screenshots/all_in_one.jpg)
+![Полноэкранный режим Стекло](screenshots/all_in_one.png)
 
 ---
 
