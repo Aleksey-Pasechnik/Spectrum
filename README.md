@@ -100,18 +100,34 @@
 |---|---|---|---|
 | ![Компактный плеер](screenshots/normal_player.png) | ![Студийный Мастер](screenshots/master_panel.png) | ![Эффекты](screenshots/effects_panel.png) | ![Кольцо настроений](screenshots/mood_ring.png) |
 
-### Hi-Fi Медиатека (`L`) и Умный Плейлист (`P`)
-Тысячи треков без задержек, мгновенный поиск `Ctrl+K`, колесо алфавита с фото исполнителей, вкладки плейлистов, поиск дубликатов и смарт-корзина:
+### Hi-Fi Медиатека (`L`) в разных темах и Умный Плейлист (`P`)
+Тысячи треков без задержек, мгновенный поиск `Ctrl+F`, ИИ-настроения, бейджи `DSD / FLAC 192к/24б`, колесо алфавита, вкладки плейлистов, поиск дубликатов и смарт-корзина:
 
-| Hi-Fi Медиатека | Киберпанк Медиатека | Умный Плейлист и Очередь |
+| Стекло (Liquid Glass) | Windows 12 (Fluent Design 2) | Киберпанк (Night City) |
 |---|---|---|
-| ![Медиатека](screenshots/media_library.png) | ![Киберпанк Медиатека](screenshots/library_cyberpunk.png) | ![Плейлист](screenshots/playlist_panel.png) |
+| ![Медиатека — Стекло](screenshots/media_library.png) | ![Медиатека — Windows 12](screenshots/library_win12.png) | ![Медиатека — Киберпанк](screenshots/library_cyberpunk.png) |
+
+| Обсидиан (Монолит) | Полярное сияние (Aurora) | Liquid White / Glass White |
+|---|---|---|
+| ![Медиатека — Обсидиан](screenshots/library_obsidian.png) | ![Медиатека — Полярное сияние](screenshots/library_aurora.png) | ![Медиатека — Liquid White](screenshots/library_liquid_white.png) |
+
+<p align="center">
+  <img src="screenshots/playlist_panel.png" alt="Умный Плейлист и Очередь Spectrum" width="680" />
+</p>
 
 ---
 
 ## 📻 Радио Spectrum — как оно работает и все фишки
 
 Встроенное интернет-радио в Spectrum — это не просто список ссылок, а полноценная аудиофильская радиосистема с живой проверкой потоков, Lossless FLAC и плавными анимациями:
+
+| Радио в теме «Стекло» | Радио в теме «Windows 12» |
+|---|---|
+| ![Радио Spectrum — Стекло](screenshots/radio_glass.png) | ![Радио Spectrum — Windows 12](screenshots/radio_win12.png) |
+
+| Радио в теме «Киберпанк» | Радио в теме «Обсидиан» |
+|---|---|
+| ![Радио Spectrum — Киберпанк](screenshots/radio_cyberpunk.png) | ![Радио Spectrum — Обсидиан](screenshots/radio_obsidian.png) |
 
 1. **Три способа навигации по эфиру:**
    - **3-барабанный выбор (Apple Liquid Glass):** три независимые колонки `НАПРАВЛЕНИЕ` → `ПОДНАПРАВЛЕНИЕ` → `★ СТАНЦИЯ` с мгновенным автозапуском станции прямо при прокрутке барабана.
