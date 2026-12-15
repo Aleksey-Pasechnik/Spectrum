@@ -1,0 +1,38 @@
+name: Auto Publish Spectrum Release
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "version.txt"
+      - "Spectrum_Setup.exe"
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish or update GitHub Release from version.txt
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER=$(tr -d '\r\n ' < version.txt)
+          if [ -z "$VER" ]; then
+            echo "version.txt is empty"
+            exit 1
+          fi
+          TAG="v${VER}"
+          echo "Publishing release ${TAG}..."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Spectrum_Setup.exe --clobber
+          else
+            gh release create "$TAG" Spectrum_Setup.exe \
+              --title "Spectrum Hi-Res Pro ${TAG}" \
+              --notes "Автоматический релиз Spectrum Hi-Res Pro ${TAG}. Установщик обновляется автоматически при пуше в ветку main."
+          fi
